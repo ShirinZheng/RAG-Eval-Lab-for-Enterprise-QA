@@ -4,6 +4,10 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # Ragas 0.4.3 imports a module removed from langchain-community 0.4.
+      - dependency-name: langchain-community
+        versions: [">=0.4"]
     groups:
       python-development:
         dependency-type: development
